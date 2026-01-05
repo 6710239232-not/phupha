@@ -1,0 +1,29 @@
+.banner{
+    width: 100%;
+    max-width: 100%;
+}
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.navbar {
+    background: rgb(61, 97, 13);
+    padding: 12px 20px;
+    display: flex;
+    gap: 20px;
+}
+.navbar a {
+    color: rgb(253, 248, 242);
+    text-decoration: none;
+     padding: 5px 15px;
+    border: 2px solid rgba(192, 255, 109, 0.5); /* สีกรอบอ่อนกว่าแถบ */
+    border-radius: 5px; /* ทำให้มุมกรอบเหลี่ยม */
+}
+.navbar a:hover {
+    color: aqua;
+     background-color: rgba(12, 19, 2, 0.2); /* เปลี่ยนสีพื้นหลังตอน hover */
+}
+
+
+
